@@ -82,10 +82,12 @@ const sorokDva = {
 
 ## 💝 Support me
 
-If my tools saved you some time, you can buy me a coffee through GitHub Sponsors.
+If my tools saved you some time, you can support my work through GitHub Sponsors, Buy Me a Coffee or PayPal (Sorokdva Labs).
 
 <p>
   <a href="https://github.com/sponsors/Sorok-Dva"><img src="https://img.shields.io/badge/Sponsor-30363D?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor me on GitHub" /></a>
+  <a href="https://buymeacoffee.com/sorokdvadek"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+  <a href="https://www.paypal.biz/sorokdvalabs"><img src="https://img.shields.io/badge/PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal" /></a>
 </p>
 
 ### 🙏 Thanks to my sponsors
