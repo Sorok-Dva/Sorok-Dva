@@ -29,6 +29,7 @@ const sorokDva = {
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**ADC Launcher**](https://community.allods-developers.eu) | Desktop launcher for the Allods Developers Community: play Allods RU in your own language, with OAuth login, auto-updates and in-game addons. Plus its API, translation pipeline and a virtual file system that serves translated packs | Electron · React · Tailwind · Express · Sequelize · MySQL · Python · C# / .NET |
+| [**Polyglotte**](https://github.com/Sorok-Dva/polyglotte) | Real-time voice translation for Discord on Windows & macOS: speak your language, your team hears you in theirs, in your own voice. Teammates are translated back as subtitles or dubbed audio | C# / .NET · Avalonia · Swift · Core Audio · Gemini Live API |
 | [**Allodex**](https://allodex.eu) | Fan encyclopedia of Allods Online: lore, talent trees from 1.1 to 17.0, cinematics, music and achievements, rendered with the game's own assets | React · Three.js · Vite · Hono · Drizzle · MySQL |
 | [**SorokDva Labs**](https://labs.sorokdva.eu) | A cabinet of digital curiosities: interactive web experiments, simulations and visualizations | TypeScript |
 | [**sorokdva.eu**](https://sorokdva.eu) | My portfolio | Next.js · Tailwind · shadcn/ui · Three.js |
